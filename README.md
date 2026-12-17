@@ -1,6 +1,12 @@
 # Browser Tab Arrows
 
-Switch tabs in Windows with the left and right arrow keys while holding Ctrl. The script uses AutoHotkey v2 to send the browser’s built-in tab shortcuts.
+On Windows, hold **Ctrl** and tap **→** for the next browser tab or **←** for the previous one.
+
+![Animated demonstration of Ctrl + Right moving from Weather to Music to Notes and Ctrl + Left moving back](demo/tab-switching.gif)
+
+[Download the 8-second demo video (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/browser-tab-arrows/main/demo/tab-switching.mp4)
+
+The script uses AutoHotkey v2 to send the browser’s built-in tab shortcuts.
 
 | Press | Action | Shortcut sent |
 | --- | --- | --- |
